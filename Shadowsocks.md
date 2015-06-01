@@ -6,7 +6,7 @@
 
 ![genotype matrix format](https://lh3.googleusercontent.com/-f0MIptskW9E/VWhvQBijB7I/AAAAAAAAAUs/6sScL7abW4Y/w506-h347/LFGKJQE%257EBBRYU_OW1CIPGNP.png)
 
-   * 然后右击，在最上面启用系统代理那里打钩，在代理模式那可以选择PAC模式或则全局模式。
+   * 然后右击，在最上面启用系统代理那里打钩，在代理模式那可以选择PAC模式或则全局模式，全局模式下可以使用IE浏览器。
 
 ![github](https://lh3.googleusercontent.com/-XbbD8Lld-Yc/VWm9tsZQemI/AAAAAAAAAYk/FQoc4DXmJRc/w506-h329/PJ_MV%2528M%2529%257EIF9LQ4E6I24ROT.png)
 
