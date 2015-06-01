@@ -11,7 +11,7 @@
 ![github](https://lh3.googleusercontent.com/-XbbD8Lld-Yc/VWm9tsZQemI/AAAAAAAAAYk/FQoc4DXmJRc/w506-h329/PJ_MV%2528M%2529%257EIF9LQ4E6I24ROT.png)
 
 
-   * 设置代理模式：打开chromre浏览器，在[Proxy-SwitchySharp](https://github.com/fxzy88/GoAgent/wiki/Proxy-SwitchySharp)里设置如下图代理方式，即新建情景模式：
+   * 设置代理模式：打开chromre浏览器，在[Proxy-SwitchySharp](https://github.com/fxzy88/GoAgent/wiki/Proxy-SwitchySharp)里设置如下图代理方式，即**新建情景模式(PAC模式下用）**：
 
  或则在SwitchyOmega选择**直接代理（全局模式下用)**。
 
