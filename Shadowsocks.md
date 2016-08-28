@@ -18,5 +18,5 @@
 ![genotype matrix format](https://lh5.googleusercontent.com/-F8Sf3ND73pQ/VWWO8KD5trI/AAAAAAAAASA/gP7asVf_vys/w853-h127-no/TZXZT4X2WE1%2528%257DF8V_OVEV%257DP.png)
 
    * ss账号获取方式：
-  我会不定期在twitter上分享一些免费得账号 需要的可以拿去用，我的twitter：@apples124222
+  我会不定期在twitter上分享一些免费得账号 需要的可以拿去用，我的twitter：@yancyfly123
   
